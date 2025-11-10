@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('Food_Coffee_shutterstock_548869246.jpg'); /* ใส่ URL ของรูปกาแฟที่ใช้เป็นพื้นหลัง */
+    background-size: cover;
+    background-position: center;
+    display: flex; /* ใช้ Flexbox */
+    flex-direction: column; /* ตั้งค่าให้เป็นแนวตั้ง */
+    height: 100vh; /* ตั้งความสูงของ body ให้เป็น 100% ของ viewport */
+}
+
+header {
+    background-color: #A0522D; /* พื้นหลังโปร่งแสง */
+    color: #fff; /* เปลี่ยนสีข้อความใน header เป็นสีขาว */
+    padding: 1rem;
+    text-align: center;
+    position: relative; /* ใช้เพื่อวางตำแหน่งปุ่มล็อกเอาท์ */
+}
+
+h1 {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center; /* จัดกลางสำหรับลิงค์ */
+    margin-top: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 1rem;
+}
+
+nav ul li a {
+    color: #fff; /* เปลี่ยนสีของลิงค์เป็นสีขาว */
+    text-decoration: none;
+    font-size: 18px; /* ขนาดตัวอักษร */
+}
+
+nav ul li a:hover {
+    color: #FF6F61; /* สีเมื่อวางเมาส์เหนือเมนู */
+}
+
+.logout-button {
+    position: absolute; /* วางปุ่มในมุมขวาบน */
+    top: 10px;
+    right: 20px;
+    background-color: #ff1500; /* สีพื้นหลังของปุ่ม */
+    border: none;
+    color: white; /* สีข้อความของปุ่ม */
+    padding: 10px 15px;
+    border-radius: 5px; /* มุมโค้งของปุ่ม */
+    cursor: pointer;
+    font-size: 16px; /* ขนาดตัวอักษร */
+}
+
+.logout-button:hover {
+    background-color: #FF4C39; /* สีเมื่อวางเมาส์เหนือปุ่ม */
+}
+
+main {
+    padding: 2rem;
+    flex: 1; /* ทำให้ main ขยายเต็มพื้นที่ที่เหลือ */
+    overflow-y: auto; /* เปิดใช้งานเลื่อนในแนวตั้ง */
+    max-height: calc(100vh - 120px); /* ปรับค่าตามความสูงของ header และ footer */
+}
+
+footer {
+    background-color: #A0522D;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
